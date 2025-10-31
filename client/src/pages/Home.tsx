@@ -28,7 +28,6 @@ export default function Home() {
         "Deep Learning",
         "Neural Networks",
         "TensorFlow",
-        "Keras",
         "Predictive Analytics",
         "Classification & Regression",
       ],
