@@ -18,7 +18,7 @@ export default function Home() {
   const skillCategories = [
     {
       category: "Programming Languages",
-      skills: ["Python", "R", "SQL"],
+      skills: ["Python", "R", "HTML", "CSS"],
     },
     {
       category: "Machine Learning & AI",
@@ -27,24 +27,39 @@ export default function Home() {
         "Unsupervised Learning",
         "Deep Learning",
         "Neural Networks",
+        "TensorFlow",
+        "Keras",
+        "Predictive Analytics",
+        "Classification & Regression",
       ],
     },
     {
       category: "Data Analysis & Visualization",
-      skills: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Scikit-Learn"],
+      skills: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Scikit-Learn", "Data Preprocessing", "Feature Engineering"],
+    },
+    {
+      category: "Technical Skills",
+      skills: [
+        "Model Development & Training",
+        "Model Evaluation & Deployment",
+        "Data Visualization",
+        "Algorithm Optimization",
+        "Web Development",
+      ],
     },
     {
       category: "Soft Skills",
       skills: [
+        "Project Management",
+        "Team Leadership",
         "Communication",
         "Critical Thinking",
         "Problem Solving",
-        "Interpersonal Skills",
+        "Stakeholder Management",
+        "Mentoring & Teaching",
+        "Time Management",
+        "Collaboration",
       ],
-    },
-    {
-      category: "Tools & Technologies",
-      skills: ["Data Analytics", "Web Development", "Research"],
     },
   ];
 
@@ -158,7 +173,7 @@ export default function Home() {
 
       <HeroSection
         name="Saksham"
-        title="Data Scientist"
+        title="AI/ML Engineer"
         email="saksham635automobile@gmail.com"
         phone="620783462"
         location="Jalandhar, Punjab, India"
