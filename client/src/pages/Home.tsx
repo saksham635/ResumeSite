@@ -168,7 +168,7 @@ export default function Home() {
       />
 
       <SummarySection
-        summary="Final-year B.Tech student specializing in AI and ML, with strong skills in web development and data analysis. Holds a diploma in Automobile Engineering and hands-on experience at Renault, offering practical industry insights. Passionate about applying technical and interdisciplinary knowledge to solve complex problems in AI, data science, and machine learning."
+        summary="Final-year B.Tech student specializing in Artificial Intelligence and Machine Learning, with a strong foundation in data analysis, data visualization, model development, and model training. Proficient in Python, TensorFlow, Scikit-learn, Pandas, NumPy, and Matplotlib, with additional experience in web development using HTML and CSS. Holds a Diploma in Automobile Engineering and hands-on industry experience at Renault, blending practical engineering knowledge with advanced computational skills. Passionate about applying machine learning algorithms, deep learning techniques, and predictive analytics to design data-driven solutions that enhance decision-making and efficiency. Skilled in data preprocessing, feature engineering, model evaluation, and deployment, with a strong interest in developing AI systems for automation and intelligent insights."
       />
 
       <SkillsSection skillCategories={skillCategories} />
