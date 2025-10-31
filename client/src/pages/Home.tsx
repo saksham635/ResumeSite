@@ -7,7 +7,7 @@ import ProjectsSection from "@/components/ProjectsSection";
 import EducationSection from "@/components/EducationSection";
 import LanguagesSection from "@/components/LanguagesSection";
 import Footer from "@/components/Footer";
-import profilePhoto from "@assets/photo_1761936488801.jpg";
+import profilePhoto from "@assets/skahsam photo_1761939612306.jpg";
 
 export default function Home() {
   const handleDownloadResume = () => {
